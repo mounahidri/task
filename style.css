@@ -1,0 +1,195 @@
+body{
+    margin:0;
+    background-color: rgb(43, 94, 213);
+
+}
+header{
+    height: 100px;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    margin-bottom: 40px; 
+}
+
+.logo img:hover{
+    width: 30%;
+   
+    margin-left: 15%;
+
+    
+
+}
+.navigation{
+    
+    width: 50%;
+    margin :20% 15% ;
+    font-size: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+.navigation a{
+    color: aliceblue;   
+    cursor: pointer;
+    font-size: 10px;
+    text-decoration: none;
+    font-weight: 10px;
+}
+
+section{
+    display: flex;
+    flex-direction: row;
+    min-height: 400px;
+    margin-top: 120px;
+}
+article{
+    
+    width: 60%;
+    margin-top: 4px;
+    margin-left: 50px;
+    color: aliceblue;
+}
+h1{
+    font-size: 30px;
+    font-weight:30px;
+    width: 22%;
+    margin-top: 50px;
+    
+}
+p{
+    
+    width: 40%;
+}
+button{
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: aliceblue ;
+    
+}
+
+.cover{
+   
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+
+    }
+.cover img {
+    width: 30%;
+    margin-left :350px; 
+    
+    
+}
+
+
+
+
+.media{
+    color: aliceblue;
+    display: flex;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items: center;
+    margin-left: 30px;
+    margin-bottom: 10px;
+}
+.image{
+    width: 1500px;
+    height: 50px;
+    display: flex;
+    flex-direction:row;
+    justify-content: center;  
+}
+@media(max-width:460px){
+    header{
+    height: 50px;
+
+}
+
+.logo img:hover{
+    width: 30%;
+
+}
+.navigation{
+    
+    width: 50%;
+    margin :2% 15% ;
+    display: flex;
+    flex-direction: row;
+    
+    
+}
+.navigation a{
+    color: aliceblue;   
+   
+}
+
+section{
+    display: flex;
+    flex-direction: row;
+    min-height: 400px;
+    margin-top: 120px;
+}
+article{
+    
+    width: 60%;
+    margin-top: 4px;
+    margin-left: 50px;
+    color: aliceblue;
+}
+h1{
+    width: 22%;
+    margin-top: 50px;
+    
+}
+p{
+    
+    width: 40%;
+}
+button{
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: aliceblue ;
+    
+}
+
+.cover{
+   
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+
+    }
+.cover img {
+    width: 5%;
+    margin-left :350px; 
+    
+    
+}
+
+
+
+
+.media{
+    color: aliceblue;
+    display: flex;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items: center;
+    margin-left: 30px;
+    margin-bottom: 10px;
+}
+.image{
+    width: 1500px;
+    height: 50px;
+    display: flex;
+    flex-direction:row;
+    justify-content: center;  
+}
+
+
+    
+};
